@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.personal.crossuserprobe'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.personal.crossuserprobe'
+        minSdk 31
+        targetSdk 32
+        versionCode 1
+        versionName '1.0'
+    }
+}
